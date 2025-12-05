@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tudo sobre FTP</title>
+    <link rel="stylesheet" href="./style.css" />
+</head>
+<header>
+    <h1>Servidor FTP (File Transfer Protocol)</h1>
+
+
+    <nav>
+        <ul>
+            <li><a href="./index.html">INÍCIO</a></li>
+            <li><a href="./sobre_FTP.html">FTP</a></li>
+            <li><a href="./sobre_SFTP.html">SFTP</a></li>
+            <li><a href="./sobre_replite.html">REPLITE</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section>
+        <h1>Oque é FTP?</h1>
+        <br>
+        <p>FTP é a abreviação de File Transfer Protocol (Protocolo de transferência de arquivos). Usando o modelo
+            cliente/servidor, o FTP suporta a transferência direta de arquivos entre seu cliente FTP escolhido e seu
+            servidor web.</p>
+        <img src="./img/what-is-ftp-server-1.png" alt="Servidor FTP">
+        <br>
+        <br>
+        <p> FTP usa dois canais separados para transferir informações: um canal de comando e um canal de dados. Por
+            padrão, ambos os canais não são criptografados, o que significa que atores maliciosos poderiam
+            potencialmente escutar as informações que você está transferindo.</p>
+        
+        <h1>Características principais </h1>
+        <br>
+
+        <ul>
+            <li>Na arquitetura cliente servidor o cliente se conecta ao servidor para enviar ou receber arquivos.</li>
+            <li>A Portas padrões são 21 (controle) e 20 (dados).</li>
+            <li>Os modos de operações são ativo e passivo.</li>
+            <li>Os tipos de transferência: ASCII (texto) e binário (imagens, vídeos, etc.). </li>
+            <li>As autenticações podem ser anônima ou com usuário e senha. </li>
+            <li>Possue velocidade geralmente rápida para arquivos grandes.</li>
+            <li>Na segurança ela não criptografa dados nem credenciais, tudo é transmitido em texto plano, tornando
+                vulnerável a interceptações.</li>
+        </ul>
+
+        <div class="container">
+            <div class="header">
+                <h1>Diferenças entre FTP e SFTP</h1>
+                <p>Comparação completa entre os protocolos de transferência</p>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Aspecto</th>
+                            <th>FTP</th>
+                            <th>SFTP</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Segurança</td>
+                            <td class="ftp-cell">Não criptografa dados</td>
+                            <td class="sftp-cell">Criptografa tudo via SSH</td>
+                        </tr>
+                        <tr>
+                            <td>Porta padrão</td>
+                            <td class="ftp-cell">21</td>
+                            <td class="sftp-cell">22</td>
+                        </tr>
+                        <tr>
+                            <td>Arquitetura</td>
+                            <td class="ftp-cell">Cliente-servidor simples</td>
+                            <td class="sftp-cell">Baseado em SSH (tunelamento seguro)</td>
+                        </tr>
+                        <tr>
+                            <td>Autenticação</td>
+                            <td class="ftp-cell">Usuário e senha (texto plano)</td>
+                            <td class="sftp-cell">Usuário/senha ou chaves SSH</td>
+                        </tr>
+                        <tr>
+                            <td>Integridade</td>
+                            <td class="ftp-cell">Não garante</td>
+                            <td class="sftp-cell">Verificação e proteção contra alterações</td>
+                        </tr>
+                        <tr>
+                            <td>Uso recomendado</td>
+                            <td class="ftp-cell">Transferências simples, não críticas</td>
+                            <td class="sftp-cell">Transferências seguras e dados sensíveis</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+
+    </section>
+</main>
+<!--Rodapé do meu site-->
+<footer>
+    <div>
+        <nav>
+            <ul>
+                <li>
+                    <a href="https://www.facebook.com/11980994351biel/">
+                        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" width="32px"
+                            height="32px" /></a>
+                </li>
+                <li>
+                    <a href="https://github.com/GSOUZA11">
+                        <img src="./img/github.png" alt="github" width="32px" height="32px" /></a>
+                </li>
+                <li>
+                    <a href="https://www.instagram.com">
+                        <img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram" width="32px"
+                            height="32px" /></a>
+                </li>
+                <li>
+                    <a
+                        href="https://www.linkedin.com/in/gabriel-souza-%F0%9F%8F%B3%EF%B8%8F%E2%80%8D%F0%9F%8C%88-48b741139/">
+                        <img src="https://cdn-icons-png.flaticon.com/512/733/733561.png" alt="LinkedIn" width="32px"
+                            height="32px" /></a>
+                </li>
+            </ul>
+        </nav>
+
+        <p>&copy; 2025 Gabriel Souza. Todos os direitos reservados.</p>
+    </div>
+</footer>
+<script src="./script.js"></script>
+</body>
+
+</html>
